@@ -1,6 +1,6 @@
 ---
 name: sigmaos-toqa-maintenance
-description: Maintain SigmaOS-toqa (system): toqa platform GUI toolkit component
+description: "Maintain SigmaOS-toqa (system): toqa platform GUI toolkit component"
 ---
 
 # SigmaOS-toqa Maintenance & Parity Skill
