@@ -4,7 +4,7 @@ toqa platform GUI toolkit component
 
 ## Overview
 
-`SigmaOS-toqa` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-toqa` — toqa multicall CLI - backend dispatch over system tools. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
