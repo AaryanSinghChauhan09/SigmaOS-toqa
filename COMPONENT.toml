@@ -7,7 +7,7 @@ description = "toqa multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-toqa"]
 depends_on = []
 
 [maturity]
