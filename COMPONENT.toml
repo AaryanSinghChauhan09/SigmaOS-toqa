@@ -3,7 +3,7 @@ name = "SigmaOS-toqa"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "toqa platform GUI toolkit component"
+description = "toqa multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
