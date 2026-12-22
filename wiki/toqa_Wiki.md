@@ -4,7 +4,7 @@ toqa platform GUI toolkit component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-toqa`
 - **Maturity:** Implemented
 - **Language:** rust
 
