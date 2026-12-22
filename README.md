@@ -1,6 +1,6 @@
 # SigmaOS-toqa
 
-- **Description:** toqa platform GUI toolkit component
+- **Description:** toqa multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~492 non-empty LOC
 - **Tests:** `tests/` present
