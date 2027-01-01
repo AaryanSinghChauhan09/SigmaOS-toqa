@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: toqa multicall CLI - backend dispatch over system tools
- toqa multicall CLI - backend dispatch over system tools
+ SigmaOS component: toqa multicall CLI - backend dispatch over system tools
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
