@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-toqa"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-toqa" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_toqa" \
         "${STAGE}/usr/bin/sigmaos-toqa"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-toqa/copyright"
