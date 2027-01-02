@@ -1,6 +1,7 @@
 ## SigmaOS-toqa
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-toqa — Development Plan
 - [toqa_Wiki](toqa_Wiki.md) — SigmaOS-toqa Component Wiki
 
 ## Fleet
